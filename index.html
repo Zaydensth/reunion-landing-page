@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class of 2005 Reunion — 20 Years Together Again</title>
+    <meta name="description" content="Join us for the Class of 2005 reunion! RSVP now and reconnect with old friends.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">Class of '05</a>
+            <ul class="nav-links">
+                <li><a href="#countdown">Countdown</a></li>
+                <li><a href="#details">Details</a></li>
+                <li><a href="#memories">Memories</a></li>
+                <li><a href="#video">Video</a></li>
+                <li><a href="#rsvp" class="nav-cta">RSVP Now</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-particles" id="particles"></div>
+        <div class="hero-content">
+            <p class="hero-eyebrow">You're Invited</p>
+            <h1 class="hero-title">Class of 2005<br><span class="hero-accent">20-Year Reunion</span></h1>
+            <p class="hero-subtitle">Two decades of memories. One unforgettable night.<br>Let's come together and celebrate how far we've come.</p>
+            <div class="hero-actions">
+                <a href="#rsvp" class="btn btn-primary">RSVP Now</a>
+                <a href="#details" class="btn btn-outline">View Details</a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll to explore</span>
+            <div class="scroll-indicator"></div>
+        </div>
+    </section>
+
+    <!-- Countdown Section -->
+    <section class="countdown-section" id="countdown">
+        <div class="container">
+            <h2 class="section-eyebrow">Mark Your Calendar</h2>
+            <p class="section-title-alt">The Countdown is On</p>
+            <div class="countdown" id="countdownTimer">
+                <div class="countdown-item">
+                    <div class="countdown-value" id="days">000</div>
+                    <div class="countdown-label">Days</div>
+                </div>
+                <div class="countdown-separator">:</div>
+                <div class="countdown-item">
+                    <div class="countdown-value" id="hours">00</div>
+                    <div class="countdown-label">Hours</div>
+                </div>
+                <div class="countdown-separator">:</div>
+                <div class="countdown-item">
+                    <div class="countdown-value" id="minutes">00</div>
+                    <div class="countdown-label">Minutes</div>
+                </div>
+                <div class="countdown-separator">:</div>
+                <div class="countdown-item">
+                    <div class="countdown-value" id="seconds">00</div>
+                    <div class="countdown-label">Seconds</div>
+                </div>
+            </div>
+            <p class="countdown-date">📅 Saturday, August 16, 2025 • 6:00 PM – 11:00 PM</p>
+        </div>
+    </section>
+
+    <!-- Event Details Section -->
+    <section class="details-section" id="details">
+        <div class="container">
+            <h2 class="section-eyebrow">Event Details</h2>
+            <p class="section-title-alt">Everything You Need to Know</p>
+            <div class="details-grid">
+                <div class="detail-card" data-animate>
+                    <div class="detail-icon">📍</div>
+                    <h3>Venue</h3>
+                    <p class="detail-main">The Grand Ballroom</p>
+                    <p class="detail-sub">1200 Heritage Avenue<br>Charlotte, NC 28202</p>
+                </div>
+                <div class="detail-card" data-animate>
+                    <div class="detail-icon">📅</div>
+                    <h3>Date & Time</h3>
+                    <p class="detail-main">August 16, 2025</p>
+                    <p class="detail-sub">6:00 PM — Cocktails<br>7:00 PM — Dinner & Program</p>
+                </div>
+                <div class="detail-card" data-animate>
+                    <div class="detail-icon">👔</div>
+                    <h3>Dress Code</h3>
+                    <p class="detail-main">Semi-Formal</p>
+                    <p class="detail-sub">Cocktail attire encouraged.<br>Come looking your best!</p>
+                </div>
+                <div class="detail-card" data-animate>
+                    <div class="detail-icon">🎶</div>
+                    <h3>Highlights</h3>
+                    <p class="detail-main">Live DJ & Photo Booth</p>
+                    <p class="detail-sub">Awards, slideshow, open bar,<br>and a trip down memory lane</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Memory Timeline Section -->
+    <section class="memories-section" id="memories">
+        <div class="container">
+            <h2 class="section-eyebrow">Class Memories</h2>
+            <p class="section-title-alt">A Walk Down Memory Lane</p>
+            <div class="timeline">
+                <div class="timeline-item left" data-animate>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2005</div>
+                        <div class="timeline-image">🎓</div>
+                        <h3>Graduation Day</h3>
+                        <p>"We threw our caps in the air and thought we had the whole world figured out. Spoiler: we didn't."</p>
+                        <span class="timeline-author">— Class of 2005</span>
+                    </div>
+                </div>
+                <div class="timeline-item right" data-animate>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2010</div>
+                        <div class="timeline-image">🌍</div>
+                        <h3>5-Year Reunion</h3>
+                        <p>"We reconnected over drinks and realized we all still remembered the lyrics to our prom song."</p>
+                        <span class="timeline-author">— Sarah M.</span>
+                    </div>
+                </div>
+                <div class="timeline-item left" data-animate>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2015</div>
+                        <div class="timeline-image">👶</div>
+                        <h3>Growing Up</h3>
+                        <p>"Half of us brought kids, the other half brought stories. Both were equally entertaining."</p>
+                        <span class="timeline-author">— Mike T.</span>
+                    </div>
+                </div>
+                <div class="timeline-item right" data-animate>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2025</div>
+                        <div class="timeline-image">🎉</div>
+                        <h3>20 Years Later</h3>
+                        <p>"We're older, wiser, and somehow still the same people who laughed in the back of history class."</p>
+                        <span class="timeline-author">— The Reunion Committee</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="video-section" id="video">
+        <div class="container">
+            <h2 class="section-eyebrow">Watch</h2>
+            <p class="section-title-alt">A Message From Your Classmates</p>
+            <p class="video-description">Before we gather in person, here's a little something to get you in the spirit. Watch this heartfelt message from your reunion committee.</p>
+            <div class="video-wrapper">
+                <div class="video-container">
+                    <iframe 
+                        src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+                        title="Class Reunion Welcome Message"
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RSVP Section -->
+    <section class="rsvp-section" id="rsvp">
+        <div class="container">
+            <h2 class="section-eyebrow">RSVP</h2>
+            <p class="section-title-alt">We'd Love to See You There</p>
+            <p class="rsvp-description">Fill out the form below to reserve your spot. We'll send you confirmation and event updates closer to the date.</p>
+            
+            <form class="rsvp-form" id="rsvpForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="firstName">First Name *</label>
+                        <input type="text" id="firstName" name="firstName" required placeholder="Your first name">
+                    </div>
+                    <div class="form-group">
+                        <label for="lastName">Last Name *</label>
+                        <input type="text" id="lastName" name="lastName" required placeholder="Your last name">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567">
+                    </div>
+                </div>
+                <div class="form-group full-width">
+                    <label for="graduatingClass">Graduating Class *</label>
+                    <select id="graduatingClass" name="graduatingClass" required>
+                        <option value="" disabled selected>Select your graduating class</option>
+                        <option value="2003">Class of 2003</option>
+                        <option value="2004">Class of 2004</option>
+                        <option value="2005">Class of 2005</option>
+                        <option value="2006">Class of 2006</option>
+                        <option value="2007">Class of 2007</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">
+                    <span class="btn-text">Reserve My Spot</span>
+                    <span class="btn-loading" style="display:none;">Sending...</span>
+                </button>
+            </form>
+
+            <div class="form-success" id="formSuccess" style="display:none;">
+                <div class="success-icon">🎉</div>
+                <h3>You're In!</h3>
+                <p>Thank you for RSVPing! We'll send you a confirmation email with all the details. See you there!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-logo">Class of '05</p>
+                <p class="footer-tagline">20 Years. Countless Memories. One Epic Night.</p>
+                <div class="footer-links">
+                    <a href="#hero">Home</a>
+                    <a href="#details">Details</a>
+                    <a href="#memories">Memories</a>
+                    <a href="#rsvp">RSVP</a>
+                </div>
+                <p class="footer-copy">&copy; 2025 Class of 2005 Reunion Committee. Made with ❤️</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
